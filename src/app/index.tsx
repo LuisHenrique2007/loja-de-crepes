@@ -41,7 +41,7 @@ export default function HomeScreen() {
       <Text className='mt-7 text-3xl font-bold mb-1'>
         Sabores
       </Text>
-      <FlatList numColumns={3}  data={pedido} keyExtractor={(item,index)=> item.id.toString()} renderItem={({item}) =>
+      <FlatList numColumns={3}  data={pedido} keyExtractor={(item)=> item.id.toString()} renderItem={({item}) =>
           <TouchableOpacity className="w-[30%] bg-orange-100 my-2 rounded mx-1 items-center" onPress={() => {
             router.push({pathname: "/compra", params: {descricao: item.descricao, imagem: item.imagem, preco: item.preco.toString()},})
           }}>
