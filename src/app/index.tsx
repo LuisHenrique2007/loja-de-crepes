@@ -35,7 +35,7 @@ export default function HomeScreen() {
         <Text className='text-4xl font-bold mt-1'>
           Tá com fome de crepe?
         </Text>
-        <TextInput className='border rounded text-xl mt-4 bg-white' placeholder='peça agora' onChangeText={(t) => setPesquisa(t)}/>
+        <TextInput className='border rounded text-xl mt-4 bg-white' placeholder='pesquise aqui' onChangeText={(t) => setPesquisa(t)}/>
       </View>
 
       <Text className='mt-7 text-3xl font-bold mb-1'>
@@ -43,7 +43,8 @@ export default function HomeScreen() {
       </Text>
       <FlatList numColumns={3}  data={pedido} keyExtractor={(item)=> item.id.toString()} renderItem={({item}) =>
           <TouchableOpacity className="w-[30%] bg-orange-100 my-2 rounded mx-1 items-center" onPress={() => {
-            router.push({pathname: "/compra", params: {descricao: item.descricao, imagem: item.imagem, preco: item.preco.toString()},})
+            router.push({pathname: "/compra", params: {descricao: item.descricao,
+               imagem: item.imagem, preco: item.preco.toString()},})
           }}>
             <Produto {... item}/>
           </TouchableOpacity>}

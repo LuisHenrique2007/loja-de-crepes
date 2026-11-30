@@ -86,11 +86,9 @@ export default function carrinho() {
                 </Text>
               </TouchableOpacity>
 
-
               <View className="flex-1">
                 <Produto imagem={crepe.imagem} preco={crepe.preco} descricao={crepe.descricao} />
               </View>
-
 
               <View className="bg-white">
                 <TouchableOpacity className="border flex-1 items-center justify-center w-14" onPress={() => addToCart(crepe)}>
@@ -99,13 +97,11 @@ export default function carrinho() {
                   </Text>
                 </TouchableOpacity>
 
-
                 <View className="border flex-1 items-center justify-center w-14">
                   <Text>
                     {crepe.quantidade}
                   </Text>
                 </View>
-
 
                 <TouchableOpacity className="border flex-1 items-center justify-center w-14" onPress={() => retirarDoCarrinho(index)}>
                   <Text className="text-orange-500 text-3xl">
